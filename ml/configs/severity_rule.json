@@ -1,0 +1,11 @@
+{
+  "category_by_damage_type": {
+    "scratch": "minor",
+    "dent": "moderate",
+    "tear": "moderate",
+    "puncture": "moderate",
+    "shattered_glass": "severe",
+    "broken_lamp": "severe",
+    "missing_part": "severe"
+  }
+}

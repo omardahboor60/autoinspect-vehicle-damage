@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تقييم شدة الضرر</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f6f9; color: #111827; font: 17px/1.6 "Segoe UI", Tahoma, sans-serif; }
+  main { max-width: 1060px; margin: auto; padding: 14px; }
+  [hidden] { display: none !important; }
+  h1 { font-size: 26px; margin: 6px 0; }
+  h2 { font-size: 20px; margin: 18px 0 6px; }
+  table { width: 100%; border-collapse: collapse; background: #fff; }
+  th, td { border: 1px solid #d5dbe5; padding: 8px 10px; text-align: right; vertical-align: top; }
+  th { background: #e8edf5; }
+  button { font: inherit; font-weight: 600; padding: 10px 16px; border: 2px solid #94a3b8; border-radius: 8px; background: #fff; color: #111827; cursor: pointer; }
+  button:hover { border-color: #1d4ed8; }
+  button:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px; }
+  button.main { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
+  button.chosen { background: #111827; border-color: #111827; color: #fff; }
+  button small { display: block; font-weight: 400; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
+  .row > .grow { flex: 1; }
+  .rates button { flex: 1 1 110px; padding: 8px 6px; }
+  #picture { display: block; margin: auto; max-width: 100%; height: 52vh; object-fit: contain; background: #dde3ec; width: 100%; }
+  #bar { height: 8px; background: #d5dbe5; border-radius: 4px; overflow: hidden; }
+  #fill { height: 100%; width: 0; background: #1d4ed8; }
+  .red { color: #c81e1e; } .blue { color: #0e7490; }
+  #problem { background: #fee2e2; padding: 10px; border-radius: 8px; }
+</style>
+</head>
+<body>
+<main>
+  <p id="problem" hidden></p>
+
+  <section id="start">
+    <h1>تقييم شدة الضرر</h1>
+    <p>بتشوف صور أضرار، وبتختار لكل ضرر: بسيط أو متوسط أو شديد. قيّم لحالك، وما تحكي مع زميلك عن الأجوبة قبل ما تخلصوا إنتو الاثنين.</p>
+    <h2>القاعدة: شو التصليح اللي بتحتاجه القطعة؟</h2>
+    <table>
+      <tr><th>الدرجة</th><th>المعنى</th><th>أمثلة</th></tr>
+      <tr><td><b>بسيط</b></td><td>الضرر عالسطح بس، وشكل القطعة ما تغيّر. بكفيها تلميع أو دهان خفيف.</td><td>خدش خفيف، قشرة دهان صغيرة</td></tr>
+      <tr><td><b>متوسط</b></td><td>شكل القطعة تغيّر أو الخدش عميق، بس القطعة بتتصلّح وبتضل عالسيارة.</td><td>طعجة، خدش عميق واصل للمعدن أو البلاستيك، شق صغير</td></tr>
+      <tr><td><b>شديد</b></td><td>القطعة مكسورة أو ممزوعة أو ناقصة أو معوجّة كثير. الأغلب بدها تبديل.</td><td>قزاز مكسور، ضو مكسور، صدام ممزوع، قطعة ناقصة</td></tr>
+    </table>
+    <h2>انتبه</h2>
+    <ul>
+      <li>قيّم الضرر المحدد <b class="red">بالأحمر</b> بس، حتى لو في أضرار ثانية بالصورة. القطعة محددة <b class="blue">بالأزرق</b>.</li>
+      <li>لا تقيّم حسب كبر المساحة الملوّنة. فكّر بالتصليح.</li>
+      <li>إذا محتار بين درجتين، اختار الأقرب للقاعدة. إذا الصورة ما بتبيّن، اختار "مش مبيّن".</li>
+      <li>إذا اسم القطعة غلط، اختار "القطعة غلط". وإذا ما في ضرر جوا الأحمر، اختار "مش ضرر".</li>
+      <li>إذا نوع الضرر المكتوب غلط بس في ضرر، قيّم الضرر اللي شايفه.</li>
+      <li>في كم صورة بترجع مرتين عن قصد، عشان نقيس ثبات التقييم. جاوب من جديد بدون ما ترجع لجوابك القديم.</li>
+      <li>التقييم رأي من الصورة، وما بيحكي إذا السيارة آمنة للسواقة.</li>
+    </ul>
+    <h2>مين بقيّم؟</h2>
+    <div class="row" id="raters"></div>
+    <p>كل شخص بختار حرف مختلف، وبضل عليه. الأجوبة بتنحفظ لحالها، وبتقدر تسكّر وترجع تكمّل.</p>
+  </section>
+
+  <section id="work" hidden>
+    <div class="row"><b id="count"></b><span class="grow"></span><span id="who"></span><button id="rules">القواعد</button></div>
+    <div id="bar"><div id="fill"></div></div>
+    <div class="row"><span id="what" class="grow"></span><button id="toggle"></button></div>
+    <img id="picture" alt="صورة الضرر">
+    <div class="row rates" id="rates"></div>
+    <div class="row"><button id="back">السابق</button><button id="next">التالي</button><span class="grow"></span><small>الأزرار 1 إلى 6 من لوحة المفاتيح، والمسطرة بتخفي التحديد</small></div>
+  </section>
+
+  <section id="end" hidden>
+    <h1>خلصت، شكراً</h1>
+    <p id="sum"></p>
+    <p>اكبس الزر لحفظ الملف. بينزل بمجلد Downloads باسم <b dir="ltr" id="file"></b>.</p>
+    <div class="row"><button class="main" id="save">احفظ النتيجة</button><button id="review">ارجع للصور</button><button id="other">شخص ثاني بقيّم</button></div>
+  </section>
+</main>
+<script>
+"use strict";
+const DATA = /*STUDY*/;
+const RATES = [
+  ["minor", "بسيط", "تلميع أو دهان"],
+  ["moderate", "متوسط", "بتتصلّح"],
+  ["severe", "شديد", "الأغلب بدها تبديل"],
+  ["unclear", "مش مبيّن", "الصورة ما بتكفي"],
+  ["wrong_part", "القطعة غلط", "الاسم مش مطابق"],
+  ["no_damage", "مش ضرر", "ما في ضرر بالأحمر"],
+];
+const DAMAGE = { dent: "طعجة", scratch: "خدش", shattered_glass: "قزاز مكسور", broken_glass: "قزاز مكسور", broken_lamp: "ضو مكسور", missing_part: "قطعة ناقصة", tear: "تمزّق", puncture: "ثقب" };
+const PART = { "Front-bumper": "الصدام الأمامي", "Back-bumper": "الصدام الخلفي", Fender: "الرفرف الأمامي", "Quarter-panel": "الرفرف الخلفي", "Front-door": "الباب الأمامي", "Back-door": "الباب الخلفي", "Rocker-panel": "العتبة تحت الأبواب", Hood: "غطا الماتور", Trunk: "الصندوق", Roof: "السقف", Grille: "الشبك الأمامي", Headlight: "الضو الأمامي", "Tail-light": "الضو الخلفي", Windshield: "القزاز الأمامي", "Back-windshield": "القزاز الخلفي", "Front-window": "شباك الباب الأمامي", "Back-window": "شباك الباب الخلفي", Mirror: "المراية", "License-plate": "نمرة السيارة", "Front-wheel": "العجل الأمامي", "Back-wheel": "العجل الخلفي" };
+const $ = (id) => document.getElementById(id);
+const byKey = Object.fromEntries(DATA.cases.map((c) => [c.key, c]));
+let rater = "", order = [], answers = {}, at = 0, marked = true, locked = false;
+
+function problem(text) { $("problem").textContent = text; $("problem").hidden = false; }
+function random(text) { // the same order every time for one rater, another order for the next
+  let h = 2166136261;
+  for (const ch of text) h = Math.imul(h ^ ch.charCodeAt(0), 16777619);
+  return () => { h += 0x6d2b79f5; let t = Math.imul(h ^ (h >>> 15), 1 | h); t ^= t + Math.imul(t ^ (t >>> 7), 61 | t); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+}
+function shuffle(items, next) {
+  const list = [...items];
+  for (let i = list.length - 1; i > 0; i--) { const j = Math.floor(next() * (i + 1)); [list[i], list[j]] = [list[j], list[i]]; }
+  return list;
+}
+function makeOrder(name) { // repeated cases come first once in the first half, then again at the end
+  const next = random(DATA.study + name);
+  const again = new Set(DATA.again);
+  const others = shuffle(DATA.cases.map((c) => c.key).filter((k) => !again.has(k)), next);
+  const half = Math.floor(others.length / 2);
+  const first = shuffle([...others.slice(0, half), ...DATA.again], next);
+  const last = shuffle([...others.slice(half).map((k) => [k, 1]), ...DATA.again.map((k) => [k, 2])], next);
+  return [...first.map((k) => [k, 1]), ...last];
+}
+const store = () => `${DATA.study}:${rater}`;
+const id = (i) => `${order[i][0]}-${order[i][1]}`;
+function keep() {
+  try { localStorage.setItem(store(), JSON.stringify(answers)); }
+  catch { problem("المتصفح ما قدر يحفظ الأجوبة. لا تسكّر الصفحة قبل ما تحفظ الملف."); }
+}
+function show(section) { for (const s of ["start", "work", "end"]) $(s).hidden = s !== section; scrollTo(0, 0); }
+function begin(name) {
+  rater = name; order = makeOrder(name);
+  try { answers = JSON.parse(localStorage.getItem(store())) || {}; } catch { answers = {}; }
+  at = order.findIndex((_, i) => !answers[id(i)]);
+  if (at < 0) return finish();
+  show("work"); draw();
+}
+function draw() {
+  const [key] = order[at], item = byKey[key], done = Object.keys(answers).length;
+  $("count").textContent = `صورة ${at + 1} من ${order.length}`;
+  $("who").textContent = `المقيّم ${rater}`;
+  $("fill").style.width = `${(100 * done) / order.length}%`;
+  $("what").textContent = `الضرر: ${DAMAGE[item.damage] || item.damage}، على ${PART[item.part] || item.part}`;
+  $("toggle").textContent = marked ? "شوف الصورة بدون تحديد" : "رجّع التحديد";
+  $("picture").src = `pictures/${key}_${marked ? "marked" : "photo"}.jpg`;
+  $("rates").replaceChildren(...RATES.map(([value, label, hint], i) => {
+    const b = document.createElement("button"), small = document.createElement("small");
+    b.textContent = `${i + 1}. ${label}`; small.textContent = hint; b.append(small);
+    if (answers[id(at)]?.rating === value) b.className = "chosen";
+    b.onclick = () => rate(value);
+    return b;
+  }));
+  $("back").disabled = at === 0;
+  $("next").disabled = !answers[id(at)];
+}
+function rate(value) {
+  if (locked) return;
+  answers[id(at)] = { rating: value, at: new Date().toISOString() };
+  keep(); draw();
+  locked = true; // a short pause shows the choice and stops a double press
+  setTimeout(() => { locked = false; forward(); }, 200);
+}
+function forward() {
+  marked = true;
+  if (at + 1 < order.length) { at++; draw(); return; }
+  const open = order.findIndex((_, i) => !answers[id(i)]);
+  if (open >= 0) { at = open; draw(); } else finish();
+}
+function finish() {
+  const n = Object.fromEntries(RATES.map(([v]) => [v, 0]));
+  for (const a of Object.values(answers)) n[a.rating]++;
+  $("sum").textContent = `قيّمت ${order.length} صورة: ` + RATES.map(([v, label]) => `${label} ${n[v]}`).join("، ") + ".";
+  $("file").textContent = `ratings_${rater}.json`;
+  show("end");
+}
+function save() {
+  const ratings = order.map(([key, showing], i) => ({ key, showing, position: i + 1, ...answers[id(i)] }));
+  const blob = new Blob([JSON.stringify({ study: DATA.study, rater, ratings }, null, 1)], { type: "application/json" });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob); link.download = `ratings_${rater}.json`; link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 5000);
+}
+for (const name of ["A", "B", "C"]) {
+  const b = document.createElement("button");
+  b.className = "main"; b.textContent = `المقيّم ${name}`; b.onclick = () => begin(name);
+  $("raters").append(b);
+}
+$("picture").onerror = () => problem("الصورة ما فتحت. لازم مجلد pictures يكون جنب الصفحة.");
+$("rules").onclick = () => show("start");
+$("toggle").onclick = () => { marked = !marked; draw(); };
+$("back").onclick = () => { if (at > 0 && !locked) { at--; marked = true; draw(); } };
+$("next").onclick = () => { if (!locked) forward(); };
+$("save").onclick = save;
+$("review").onclick = () => { at = 0; show("work"); draw(); };
+$("other").onclick = () => show("start");
+document.onkeydown = (event) => {
+  if ($("work").hidden || event.repeat || event.ctrlKey || event.altKey) return;
+  const n = Number(event.key);
+  if (n >= 1 && n <= RATES.length) rate(RATES[n - 1][0]);
+  if (event.key === " ") { event.preventDefault(); marked = !marked; draw(); }
+};
+</script>
+</body>
+</html>

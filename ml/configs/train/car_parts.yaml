@@ -1,0 +1,26 @@
+# Baseline for Stage 1 (vehicle parts). Choose settings on val only; test is used once at the end.
+# These are starting values, not results. Ultralytics documents every key under "Train settings".
+model: yolo26s-seg.pt
+epochs: 100
+patience: 25
+imgsz: 640
+batch: 16
+seed: 0
+deterministic: true
+workers: 2
+cache: false
+save_period: 10
+
+# Augmentation runs on train only. No vertical flip or strong rotation: cars stand upright.
+hsv_h: 0.015
+hsv_s: 0.5
+hsv_v: 0.4
+degrees: 5.0
+translate: 0.1
+scale: 0.4
+fliplr: 0.5
+flipud: 0.0
+mosaic: 1.0
+close_mosaic: 10
+mixup: 0.0
+copy_paste: 0.0

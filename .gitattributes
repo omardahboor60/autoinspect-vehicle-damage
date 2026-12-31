@@ -1,0 +1,6 @@
+# Keep LF line endings on every computer (Prettier and Ruff expect them).
+* text=auto eol=lf
+*.docx binary
+*.ttf binary
+# Windows command files need CRLF.
+*.cmd text eol=crlf

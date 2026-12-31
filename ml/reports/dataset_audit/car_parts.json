@@ -1,0 +1,491 @@
+{
+ "dataset": "car_parts",
+ "images": 998,
+ "splits": {
+  "all": 998
+ },
+ "unreadable": {},
+ "incomplete_jpeg": [],
+ "nonstandard_jpeg_end": [],
+ "formats": {
+  "PNG/RGBA": 899,
+  "JPEG/RGB": 99
+ },
+ "exif_rotated": [],
+ "size_differs_from_annotation": [],
+ "width_px": {
+  "min": 562,
+  "p5": 571.0,
+  "median": 736.5,
+  "p95": 850.4,
+  "max": 916
+ },
+ "height_px": {
+  "min": 280,
+  "p5": 394.0,
+  "median": 493.0,
+  "p95": 621.05,
+  "max": 684
+ },
+ "exact_duplicate_groups": [],
+ "near_duplicate_rule": {
+  "max_hash_distance_of_256": 32,
+  "max_thumbnail_difference": 12.0
+ },
+ "near_duplicate_pairs": [
+  {
+   "a": "Car damages dataset/File1/img/Car damages 1380.png",
+   "b": "Car damages dataset/File1/img/Car damages 1583.png",
+   "hash_distance": 18,
+   "thumb_difference": 9.34
+  }
+ ],
+ "near_duplicate_groups": [
+  [
+   "Car damages dataset/File1/img/Car damages 1380.png",
+   "Car damages dataset/File1/img/Car damages 1583.png"
+  ]
+ ],
+ "near_duplicate_pairs_across_splits": [],
+ "objects": 15767,
+ "images_without_objects": [],
+ "objects_with_holes": 140,
+ "repeated_single_parts": {
+  "Car damages dataset/File1/img/Car damages 1044.png": [
+   "Front-wheel"
+  ],
+  "Car damages dataset/File1/img/Car damages 1060.png": [
+   "Back-wheel"
+  ],
+  "Car damages dataset/File1/img/Car damages 1086.png": [
+   "Front-bumper"
+  ],
+  "Car damages dataset/File1/img/Car damages 1104.png": [
+   "Back-wheel"
+  ],
+  "Car damages dataset/File1/img/Car damages 1110.png": [
+   "Back-windshield"
+  ],
+  "Car damages dataset/File1/img/Car damages 1122.png": [
+   "Front-door",
+   "Windshield"
+  ],
+  "Car damages dataset/File1/img/Car damages 1125.png": [
+   "Front-door"
+  ],
+  "Car damages dataset/File1/img/Car damages 1126.png": [
+   "Front-bumper"
+  ],
+  "Car damages dataset/File1/img/Car damages 1129.png": [
+   "Roof"
+  ],
+  "Car damages dataset/File1/img/Car damages 1133.png": [
+   "Back-door",
+   "Front-door"
+  ],
+  "Car damages dataset/File1/img/Car damages 1135.png": [
+   "Roof"
+  ],
+  "Car damages dataset/File1/img/Car damages 1136.png": [
+   "Back-door"
+  ],
+  "Car damages dataset/File1/img/Car damages 1162.png": [
+   "Front-wheel"
+  ],
+  "Car damages dataset/File1/img/Car damages 120.png": [
+   "Front-bumper"
+  ],
+  "Car damages dataset/File1/img/Car damages 1287.png": [
+   "Back-wheel"
+  ],
+  "Car damages dataset/File1/img/Car damages 1345.png": [
+   "Front-door",
+   "Back-door"
+  ],
+  "Car damages dataset/File1/img/Car damages 1369.png": [
+   "Front-bumper",
+   "Front-door"
+  ],
+  "Car damages dataset/File1/img/Car damages 137.png": [
+   "Back-wheel"
+  ],
+  "Car damages dataset/File1/img/Car damages 1391.jpg": [
+   "Back-door"
+  ],
+  "Car damages dataset/File1/img/Car damages 1423.png": [
+   "Front-door"
+  ],
+  "Car damages dataset/File1/img/Car damages 1424.png": [
+   "Front-bumper"
+  ],
+  "Car damages dataset/File1/img/Car damages 1437.png": [
+   "Back-door"
+  ],
+  "Car damages dataset/File1/img/Car damages 1447.png": [
+   "Back-bumper"
+  ],
+  "Car damages dataset/File1/img/Car damages 1486.png": [
+   "Back-wheel"
+  ],
+  "Car damages dataset/File1/img/Car damages 1546.png": [
+   "Back-door"
+  ],
+  "Car damages dataset/File1/img/Car damages 1547.png": [
+   "Front-bumper"
+  ],
+  "Car damages dataset/File1/img/Car damages 1613.png": [
+   "Front-wheel"
+  ],
+  "Car damages dataset/File1/img/Car damages 162.png": [
+   "Front-door"
+  ],
+  "Car damages dataset/File1/img/Car damages 1672.png": [
+   "Back-wheel"
+  ],
+  "Car damages dataset/File1/img/Car damages 1707.png": [
+   "Front-bumper"
+  ],
+  "Car damages dataset/File1/img/Car damages 1714.png": [
+   "Front-door"
+  ],
+  "Car damages dataset/File1/img/Car damages 1733.jpg": [
+   "Front-wheel"
+  ],
+  "Car damages dataset/File1/img/Car damages 1741.png": [
+   "Back-bumper",
+   "Front-bumper"
+  ],
+  "Car damages dataset/File1/img/Car damages 1744.png": [
+   "Front-bumper"
+  ],
+  "Car damages dataset/File1/img/Car damages 210.png": [
+   "Front-wheel"
+  ],
+  "Car damages dataset/File1/img/Car damages 220.jpg": [
+   "Front-door"
+  ],
+  "Car damages dataset/File1/img/Car damages 231.png": [
+   "Back-wheel"
+  ],
+  "Car damages dataset/File1/img/Car damages 248.png": [
+   "Front-bumper"
+  ],
+  "Car damages dataset/File1/img/Car damages 267.png": [
+   "Back-wheel"
+  ],
+  "Car damages dataset/File1/img/Car damages 656.png": [
+   "Back-wheel"
+  ],
+  "Car damages dataset/File1/img/Car damages 725.png": [
+   "Front-door"
+  ],
+  "Car damages dataset/File1/img/Car damages 759.png": [
+   "Front-door"
+  ],
+  "Car damages dataset/File1/img/Car damages 945.png": [
+   "Front-wheel"
+  ]
+ },
+ "classes": {
+  "Back-window": {
+   "objects": 1237,
+   "images_by_split": {
+    "all": 812
+   },
+   "median_share_of_image": 0.00661
+  },
+  "Mirror": {
+   "objects": 987,
+   "images_by_split": {
+    "all": 839
+   },
+   "median_share_of_image": 0.00335
+  },
+  "Front-window": {
+   "objects": 951,
+   "images_by_split": {
+    "all": 826
+   },
+   "median_share_of_image": 0.01082
+  },
+  "Fender": {
+   "objects": 935,
+   "images_by_split": {
+    "all": 895
+   },
+   "median_share_of_image": 0.0309
+  },
+  "Front-door": {
+   "objects": 917,
+   "images_by_split": {
+    "all": 905
+   },
+   "median_share_of_image": 0.05191
+  },
+  "Headlight": {
+   "objects": 914,
+   "images_by_split": {
+    "all": 658
+   },
+   "median_share_of_image": 0.01442
+  },
+  "Front-wheel": {
+   "objects": 885,
+   "images_by_split": {
+    "all": 879
+   },
+   "median_share_of_image": 0.0286
+  },
+  "Back-wheel": {
+   "objects": 865,
+   "images_by_split": {
+    "all": 856
+   },
+   "median_share_of_image": 0.00906
+  },
+  "Rocker-panel": {
+   "objects": 860,
+   "images_by_split": {
+    "all": 858
+   },
+   "median_share_of_image": 0.00499
+  },
+  "Quarter-panel": {
+   "objects": 855,
+   "images_by_split": {
+    "all": 838
+   },
+   "median_share_of_image": 0.00828
+  },
+  "Roof": {
+   "objects": 793,
+   "images_by_split": {
+    "all": 790
+   },
+   "median_share_of_image": 0.00805
+  },
+  "Back-door": {
+   "objects": 721,
+   "images_by_split": {
+    "all": 714
+   },
+   "median_share_of_image": 0.03405
+  },
+  "Tail-light": {
+   "objects": 721,
+   "images_by_split": {
+    "all": 470
+   },
+   "median_share_of_image": 0.00438
+  },
+  "Hood": {
+   "objects": 712,
+   "images_by_split": {
+    "all": 712
+   },
+   "median_share_of_image": 0.07033
+  },
+  "Front-bumper": {
+   "objects": 705,
+   "images_by_split": {
+    "all": 693
+   },
+   "median_share_of_image": 0.08794
+  },
+  "Windshield": {
+   "objects": 632,
+   "images_by_split": {
+    "all": 631
+   },
+   "median_share_of_image": 0.04676
+  },
+  "Grille": {
+   "objects": 577,
+   "images_by_split": {
+    "all": 531
+   },
+   "median_share_of_image": 0.01443
+  },
+  "Back-bumper": {
+   "objects": 443,
+   "images_by_split": {
+    "all": 441
+   },
+   "median_share_of_image": 0.06963
+  },
+  "Trunk": {
+   "objects": 416,
+   "images_by_split": {
+    "all": 351
+   },
+   "median_share_of_image": 0.04552
+  },
+  "License-plate": {
+   "objects": 370,
+   "images_by_split": {
+    "all": 368
+   },
+   "median_share_of_image": 0.00589
+  },
+  "Back-windshield": {
+   "objects": 271,
+   "images_by_split": {
+    "all": 270
+   },
+   "median_share_of_image": 0.04345
+  }
+ },
+ "annotation_issues": {
+  "self_intersecting": {
+   "count": 133,
+   "by_class": {
+    "Hood": 3,
+    "Front-door": 12,
+    "Trunk": 12,
+    "Front-window": 5,
+    "Mirror": 5,
+    "Fender": 11,
+    "Back-bumper": 4,
+    "Quarter-panel": 15,
+    "License-plate": 2,
+    "Back-wheel": 3,
+    "Grille": 10,
+    "Windshield": 3,
+    "Roof": 13,
+    "Tail-light": 5,
+    "Headlight": 4,
+    "Front-bumper": 10,
+    "Back-window": 5,
+    "Back-door": 7,
+    "Rocker-panel": 1,
+    "Front-wheel": 3
+   },
+   "images": [
+    "Car damages dataset/File1/img/Car damages 1031.jpg",
+    "Car damages dataset/File1/img/Car damages 1039.png",
+    "Car damages dataset/File1/img/Car damages 1042.png",
+    "Car damages dataset/File1/img/Car damages 1043.jpg",
+    "Car damages dataset/File1/img/Car damages 1045.png",
+    "Car damages dataset/File1/img/Car damages 1047.png",
+    "Car damages dataset/File1/img/Car damages 1048.png",
+    "Car damages dataset/File1/img/Car damages 1052.png",
+    "Car damages dataset/File1/img/Car damages 1055.jpg",
+    "Car damages dataset/File1/img/Car damages 1056.png",
+    "Car damages dataset/File1/img/Car damages 106.png",
+    "Car damages dataset/File1/img/Car damages 108.png",
+    "Car damages dataset/File1/img/Car damages 1094.png",
+    "Car damages dataset/File1/img/Car damages 1103.jpg",
+    "Car damages dataset/File1/img/Car damages 113.png",
+    "Car damages dataset/File1/img/Car damages 1168.png",
+    "Car damages dataset/File1/img/Car damages 1171.png",
+    "Car damages dataset/File1/img/Car damages 1181.jpg",
+    "Car damages dataset/File1/img/Car damages 12.png",
+    "Car damages dataset/File1/img/Car damages 132.png",
+    "Car damages dataset/File1/img/Car damages 1337.png",
+    "Car damages dataset/File1/img/Car damages 1344.png",
+    "Car damages dataset/File1/img/Car damages 1382.png",
+    "Car damages dataset/File1/img/Car damages 14.png",
+    "Car damages dataset/File1/img/Car damages 143.png",
+    "Car damages dataset/File1/img/Car damages 1436.png",
+    "Car damages dataset/File1/img/Car damages 1443.png",
+    "Car damages dataset/File1/img/Car damages 1444.png",
+    "Car damages dataset/File1/img/Car damages 1449.png",
+    "Car damages dataset/File1/img/Car damages 1460.png",
+    "Car damages dataset/File1/img/Car damages 1461.png",
+    "Car damages dataset/File1/img/Car damages 1462.png",
+    "Car damages dataset/File1/img/Car damages 1463.jpg",
+    "Car damages dataset/File1/img/Car damages 1470.png",
+    "Car damages dataset/File1/img/Car damages 1471.png",
+    "Car damages dataset/File1/img/Car damages 1482.png",
+    "Car damages dataset/File1/img/Car damages 1485.png",
+    "Car damages dataset/File1/img/Car damages 1487.jpg",
+    "Car damages dataset/File1/img/Car damages 149.png",
+    "Car damages dataset/File1/img/Car damages 1490.png",
+    "Car damages dataset/File1/img/Car damages 1497.png",
+    "Car damages dataset/File1/img/Car damages 1501.png",
+    "Car damages dataset/File1/img/Car damages 1502.png",
+    "Car damages dataset/File1/img/Car damages 1504.png",
+    "Car damages dataset/File1/img/Car damages 152.png",
+    "Car damages dataset/File1/img/Car damages 154.png",
+    "Car damages dataset/File1/img/Car damages 1547.png",
+    "Car damages dataset/File1/img/Car damages 156.png",
+    "Car damages dataset/File1/img/Car damages 157.png",
+    "Car damages dataset/File1/img/Car damages 1578.png",
+    "Car damages dataset/File1/img/Car damages 1585.png",
+    "Car damages dataset/File1/img/Car damages 1586.jpg",
+    "Car damages dataset/File1/img/Car damages 159.png",
+    "Car damages dataset/File1/img/Car damages 1591.png",
+    "Car damages dataset/File1/img/Car damages 1594.png",
+    "Car damages dataset/File1/img/Car damages 160.png",
+    "Car damages dataset/File1/img/Car damages 1611.png",
+    "Car damages dataset/File1/img/Car damages 1618.png",
+    "Car damages dataset/File1/img/Car damages 1620.png",
+    "Car damages dataset/File1/img/Car damages 1630.png",
+    "Car damages dataset/File1/img/Car damages 1637.jpg",
+    "Car damages dataset/File1/img/Car damages 1656.png",
+    "Car damages dataset/File1/img/Car damages 1660.png",
+    "Car damages dataset/File1/img/Car damages 1670.png",
+    "Car damages dataset/File1/img/Car damages 1678.png",
+    "Car damages dataset/File1/img/Car damages 168.png",
+    "Car damages dataset/File1/img/Car damages 1680.png",
+    "Car damages dataset/File1/img/Car damages 1685.jpg",
+    "Car damages dataset/File1/img/Car damages 1699.png",
+    "Car damages dataset/File1/img/Car damages 17.png",
+    "Car damages dataset/File1/img/Car damages 1724.png",
+    "Car damages dataset/File1/img/Car damages 1726.png",
+    "Car damages dataset/File1/img/Car damages 1728.png",
+    "Car damages dataset/File1/img/Car damages 1731.png",
+    "Car damages dataset/File1/img/Car damages 1732.png",
+    "Car damages dataset/File1/img/Car damages 1737.png",
+    "Car damages dataset/File1/img/Car damages 1738.png",
+    "Car damages dataset/File1/img/Car damages 1739.png",
+    "Car damages dataset/File1/img/Car damages 174.png",
+    "Car damages dataset/File1/img/Car damages 1743.png",
+    "Car damages dataset/File1/img/Car damages 1747.png",
+    "Car damages dataset/File1/img/Car damages 1750.png",
+    "Car damages dataset/File1/img/Car damages 1751.png",
+    "Car damages dataset/File1/img/Car damages 1753.png",
+    "Car damages dataset/File1/img/Car damages 177.jpg",
+    "Car damages dataset/File1/img/Car damages 179.png",
+    "Car damages dataset/File1/img/Car damages 240.png",
+    "Car damages dataset/File1/img/Car damages 242.png",
+    "Car damages dataset/File1/img/Car damages 251.png",
+    "Car damages dataset/File1/img/Car damages 256.png",
+    "Car damages dataset/File1/img/Car damages 257.png",
+    "Car damages dataset/File1/img/Car damages 263.jpg",
+    "Car damages dataset/File1/img/Car damages 264.png",
+    "Car damages dataset/File1/img/Car damages 268.jpg",
+    "Car damages dataset/File1/img/Car damages 296.png",
+    "Car damages dataset/File1/img/Car damages 323.png",
+    "Car damages dataset/File1/img/Car damages 324.png",
+    "Car damages dataset/File1/img/Car damages 337.png",
+    "Car damages dataset/File1/img/Car damages 341.png",
+    "Car damages dataset/File1/img/Car damages 342.png",
+    "Car damages dataset/File1/img/Car damages 343.png",
+    "Car damages dataset/File1/img/Car damages 344.png",
+    "Car damages dataset/File1/img/Car damages 345.png",
+    "Car damages dataset/File1/img/Car damages 638.png",
+    "Car damages dataset/File1/img/Car damages 664.png",
+    "Car damages dataset/File1/img/Car damages 674.jpg",
+    "Car damages dataset/File1/img/Car damages 709.png",
+    "Car damages dataset/File1/img/Car damages 720.png",
+    "Car damages dataset/File1/img/Car damages 723.png",
+    "Car damages dataset/File1/img/Car damages 732.png",
+    "Car damages dataset/File1/img/Car damages 761.png",
+    "Car damages dataset/File1/img/Car damages 870.png",
+    "Car damages dataset/File1/img/Car damages 878.png",
+    "Car damages dataset/File1/img/Car damages 900.png",
+    "Car damages dataset/File1/img/Car damages 959.png"
+   ]
+  },
+  "tiny_or_zero_area": {
+   "count": 1,
+   "by_class": {
+    "Back-window": 1
+   },
+   "images": [
+    "Car damages dataset/File1/img/Car damages 1437.png"
+   ]
+  }
+ }
+}

@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+/*
+ * AutoInspect AI design tokens.
+ * The product is dark-only by design (automotive-tech identity); tokens follow the
+ * shadcn/ui naming convention so generated components keep working.
+ */
+:root {
+  color-scheme: dark;
+
+  /* Brand palette */
+  --brand-bg: #080d18;
+  --brand-surface: #111827;
+  --brand-blue: #2563eb;
+  --brand-cyan: #22d3ee;
+  --brand-text: #f8fafc;
+  --brand-muted: #94a3b8;
+
+  /* Semantic tokens */
+  --background: var(--brand-bg);
+  --foreground: var(--brand-text);
+  --card: var(--brand-surface);
+  --card-foreground: var(--brand-text);
+  --popover: #0d1424;
+  --popover-foreground: var(--brand-text);
+  --primary: var(--brand-blue);
+  --primary-foreground: #ffffff;
+  --secondary: #172033;
+  --secondary-foreground: var(--brand-text);
+  --muted: #131c2e;
+  --muted-foreground: var(--brand-muted);
+  --accent: #1a2540;
+  --accent-foreground: var(--brand-text);
+  --highlight: var(--brand-cyan);
+  --destructive: #f87171;
+  --warning: #fbbf24;
+  --success: #34d399;
+  --border: rgb(148 163 184 / 0.14);
+  --border-strong: rgb(148 163 184 / 0.24);
+  --input: rgb(148 163 184 / 0.2);
+  --ring: var(--brand-cyan);
+  --radius: 0.75rem;
+
+  /* Mask overlay palette (component preview + future results) */
+  --mask-part: #22d3ee;
+  --mask-damage: #f97316;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-highlight: var(--highlight);
+  --color-destructive: var(--destructive);
+  --color-warning: var(--warning);
+  --color-success: var(--success);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-mask-part: var(--mask-part);
+  --color-mask-damage: var(--mask-damage);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-manrope);
+  --font-mono: var(--font-jetbrains-mono);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display), var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  ::selection {
+    background: rgb(37 99 235 / 0.45);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  [id] {
+    scroll-margin-top: 6rem;
+  }
+}
+
+@layer utilities {
+  /* Fine technical grid used behind hero/preview visuals. */
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, rgb(148 163 184 / 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(148 163 184 / 0.06) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

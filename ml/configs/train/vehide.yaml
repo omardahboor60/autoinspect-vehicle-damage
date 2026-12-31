@@ -1,0 +1,27 @@
+# Baseline for Stage 2 (damage). Choose settings on val only; test is used once at the end.
+# These are starting values, not results. Ultralytics documents every key under "Train settings".
+model: yolo26s-seg.pt
+epochs: 80
+patience: 20
+imgsz: 640
+batch: 16
+seed: 0
+deterministic: true
+workers: 2
+cache: false
+save_period: 5
+
+# Augmentation runs on train only. Colour changes stay small and blur or mixup are off, because
+# scratches are thin and low in contrast.
+hsv_h: 0.01
+hsv_s: 0.4
+hsv_v: 0.3
+degrees: 5.0
+translate: 0.1
+scale: 0.3
+fliplr: 0.5
+flipud: 0.0
+mosaic: 0.5
+close_mosaic: 15
+mixup: 0.0
+copy_paste: 0.0

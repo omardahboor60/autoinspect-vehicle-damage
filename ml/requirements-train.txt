@@ -1,0 +1,4 @@
+# Training environment (Colab or a computer with an NVIDIA GPU). Separate from the backend.
+# Ultralytics is AGPL-3.0: fine for this academic project, a closed product needs their licence.
+ultralytics==8.4.254
+PyYAML==6.0.5

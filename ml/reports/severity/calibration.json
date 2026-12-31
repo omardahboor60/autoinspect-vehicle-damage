@@ -1,0 +1,897 @@
+{
+ "study": "severity-9-60",
+ "versions": {
+  "association_config": "association_config 1",
+  "damage_segmentation": "vehide-yolo26s-seg 1",
+  "part_segmentation": "car_parts-yolo26s-seg 2"
+ },
+ "repair_experience_of_raters": "none",
+ "cases": 60,
+ "raters": {
+  "A": {
+   "answers": {
+    "minor": 14,
+    "severe": 22,
+    "moderate": 17,
+    "no_damage": 1,
+    "unclear": 5,
+    "wrong_part": 1
+   },
+   "repeats_same": 5,
+   "repeats": 6
+  },
+  "B": {
+   "answers": {
+    "no_damage": 3,
+    "severe": 17,
+    "wrong_part": 9,
+    "moderate": 16,
+    "unclear": 11,
+    "minor": 4
+   },
+   "repeats_same": 5,
+   "repeats": 6
+  },
+  "C": {
+   "answers": {
+    "no_damage": 3,
+    "wrong_part": 17,
+    "unclear": 8,
+    "moderate": 12,
+    "severe": 15,
+    "minor": 5
+   },
+   "repeats_same": 4,
+   "repeats": 6
+  }
+ },
+ "pairs": {
+  "AB": {
+   "same_answer": 22,
+   "both_gave_category": 32,
+   "same_category": 21,
+   "minor_against_severe": 1,
+   "weighted_kappa": 0.563
+  },
+  "AC": {
+   "same_answer": 21,
+   "both_gave_category": 28,
+   "same_category": 19,
+   "minor_against_severe": 0,
+   "weighted_kappa": 0.727
+  },
+  "BC": {
+   "same_answer": 36,
+   "both_gave_category": 26,
+   "same_category": 24,
+   "minor_against_severe": 0,
+   "weighted_kappa": 0.916
+  }
+ },
+ "all_raters_same": 15,
+ "agreed": {
+  "no_damage": 2,
+  "None": 11,
+  "wrong_part": 9,
+  "moderate": 14,
+  "severe": 16,
+  "unclear": 2,
+  "minor": 6
+ },
+ "leave_one_out": {
+  "most_common": {
+   "right": 16,
+   "of": 36,
+   "balanced_accuracy": 0.333,
+   "minor_severe_mixed_up": 6
+  },
+  "damage_type": {
+   "right": 35,
+   "of": 36,
+   "balanced_accuracy": 0.944,
+   "minor_severe_mixed_up": 0
+  },
+  "ratio_limits": {
+   "right": 19,
+   "of": 36,
+   "balanced_accuracy": 0.581,
+   "minor_severe_mixed_up": 3
+  },
+  "limits_range": {
+   "moderate_from": [
+    0.06,
+    0.161
+   ],
+   "severe_from": [
+    0.416,
+    0.437
+   ]
+  }
+ },
+ "limits_on_all_cases": [
+  0.16,
+  0.418
+ ],
+ "examples": [
+  {
+   "key": "056",
+   "photo": "images/val/train_07012020_104731image684397.jpg",
+   "damage": "scratch",
+   "part": "Back-door",
+   "ratio": 0.0234,
+   "votes": {
+    "A": "minor",
+    "B": "no_damage",
+    "C": "no_damage"
+   },
+   "agreed": "no_damage"
+  },
+  {
+   "key": "148",
+   "photo": "images/val/train_13102020_092622image341629.jpg",
+   "damage": "tear",
+   "part": "Back-bumper",
+   "ratio": 0.0316,
+   "votes": {
+    "A": "minor",
+    "B": "severe",
+    "C": "wrong_part"
+   },
+   "agreed": null
+  },
+  {
+   "key": "092",
+   "photo": "images/val/train_11112020_162951image354797.jpg",
+   "damage": "missing_part",
+   "part": "Front-wheel",
+   "ratio": 0.9345,
+   "votes": {
+    "A": "severe",
+    "B": "wrong_part",
+    "C": "wrong_part"
+   },
+   "agreed": "wrong_part"
+  },
+  {
+   "key": "174",
+   "photo": "images/val/train_24122020_154720image549948.jpg",
+   "damage": "puncture",
+   "part": "Front-door",
+   "ratio": 0.0052,
+   "votes": {
+    "A": "moderate",
+    "B": "moderate",
+    "C": "unclear"
+   },
+   "agreed": "moderate"
+  },
+  {
+   "key": "104",
+   "photo": "images/val/train_07012020_110338image100601.jpg",
+   "damage": "dent",
+   "part": "Fender",
+   "ratio": 0.1859,
+   "votes": {
+    "A": "moderate",
+    "B": "moderate",
+    "C": "moderate"
+   },
+   "agreed": "moderate"
+  },
+  {
+   "key": "147",
+   "photo": "images/val/val_06102020_133302image916964.jpg",
+   "damage": "shattered_glass",
+   "part": "Windshield",
+   "ratio": 0.9449,
+   "votes": {
+    "A": "severe",
+    "B": "severe",
+    "C": "wrong_part"
+   },
+   "agreed": "severe"
+  },
+  {
+   "key": "048",
+   "photo": "images/val/train_20102020_094308image304589.jpg",
+   "damage": "broken_lamp",
+   "part": "Tail-light",
+   "ratio": 0.467,
+   "votes": {
+    "A": "severe",
+    "B": "severe",
+    "C": "severe"
+   },
+   "agreed": "severe"
+  },
+  {
+   "key": "076",
+   "photo": "images/val/val_06102020_133340image693926.jpg",
+   "damage": "scratch",
+   "part": "Fender",
+   "ratio": 0.7772,
+   "votes": {
+    "A": "moderate",
+    "B": "wrong_part",
+    "C": "wrong_part"
+   },
+   "agreed": "wrong_part"
+  },
+  {
+   "key": "163",
+   "photo": "images/val/train_03012020_112527image402555.jpg",
+   "damage": "tear",
+   "part": "Back-bumper",
+   "ratio": 0.0755,
+   "votes": {
+    "A": "severe",
+    "B": "moderate",
+    "C": "moderate"
+   },
+   "agreed": "moderate"
+  },
+  {
+   "key": "139",
+   "photo": "images/val/train_31012020_135309image462361.jpg",
+   "damage": "missing_part",
+   "part": "Back-bumper",
+   "ratio": 0.0628,
+   "votes": {
+    "A": "moderate",
+    "B": "severe",
+    "C": "severe"
+   },
+   "agreed": "severe"
+  },
+  {
+   "key": "095",
+   "photo": "images/val/train_20112020_135758image678347.jpg",
+   "damage": "puncture",
+   "part": "Front-bumper",
+   "ratio": 0.0264,
+   "votes": {
+    "A": "moderate",
+    "B": "severe",
+    "C": "unclear"
+   },
+   "agreed": null
+  },
+  {
+   "key": "023",
+   "photo": "images/val/train_20012020_083424image539519.jpg",
+   "damage": "dent",
+   "part": "Fender",
+   "ratio": 0.3652,
+   "votes": {
+    "A": "moderate",
+    "B": "moderate",
+    "C": "moderate"
+   },
+   "agreed": "moderate"
+  },
+  {
+   "key": "058",
+   "photo": "images/val/val_13012020_084216image441700.jpg",
+   "damage": "shattered_glass",
+   "part": "Front-door",
+   "ratio": 0.4565,
+   "votes": {
+    "A": "severe",
+    "B": "wrong_part",
+    "C": "wrong_part"
+   },
+   "agreed": "wrong_part"
+  },
+  {
+   "key": "090",
+   "photo": "images/val/train_21012020_085542image747859.jpg",
+   "damage": "broken_lamp",
+   "part": "Headlight",
+   "ratio": 0.3057,
+   "votes": {
+    "A": "severe",
+    "B": "severe",
+    "C": "severe"
+   },
+   "agreed": "severe"
+  },
+  {
+   "key": "079",
+   "photo": "images/val/train_02012020_135953image284538.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "ratio": 0.0737,
+   "votes": {
+    "A": "minor",
+    "B": "wrong_part",
+    "C": "wrong_part"
+   },
+   "agreed": "wrong_part"
+  },
+  {
+   "key": "074",
+   "photo": "images/val/train_20012020_092606image623737.jpg",
+   "damage": "tear",
+   "part": "Front-bumper",
+   "ratio": 0.0109,
+   "votes": {
+    "A": "minor",
+    "B": "moderate",
+    "C": "moderate"
+   },
+   "agreed": "moderate"
+  },
+  {
+   "key": "099",
+   "photo": "images/val/train_20012020_092539image203161.jpg",
+   "damage": "missing_part",
+   "part": "Mirror",
+   "ratio": 0.6119,
+   "votes": {
+    "A": "moderate",
+    "B": "severe",
+    "C": "severe"
+   },
+   "agreed": "severe"
+  },
+  {
+   "key": "072",
+   "photo": "images/val/train_15102020_150056image174470.jpg",
+   "damage": "puncture",
+   "part": "Front-bumper",
+   "ratio": 0.0108,
+   "votes": {
+    "A": "severe",
+    "B": "moderate",
+    "C": "moderate"
+   },
+   "agreed": "moderate"
+  },
+  {
+   "key": "065",
+   "photo": "images/val/train_20012020_092609image490711.jpg",
+   "damage": "dent",
+   "part": "License-plate",
+   "ratio": 0.9849,
+   "votes": {
+    "A": "no_damage",
+    "B": "moderate",
+    "C": "no_damage"
+   },
+   "agreed": "no_damage"
+  },
+  {
+   "key": "136",
+   "photo": "images/val/train_09012020_161925image280715.jpg",
+   "damage": "shattered_glass",
+   "part": "Front-window",
+   "ratio": 0.8453,
+   "votes": {
+    "A": "unclear",
+    "B": "no_damage",
+    "C": "wrong_part"
+   },
+   "agreed": null
+  },
+  {
+   "key": "025",
+   "photo": "images/val/train_15012020_141700image893001.jpg",
+   "damage": "broken_lamp",
+   "part": "Tail-light",
+   "ratio": 0.5058,
+   "votes": {
+    "A": "severe",
+    "B": "unclear",
+    "C": "severe"
+   },
+   "agreed": "severe"
+  },
+  {
+   "key": "042",
+   "photo": "images/val/train_08052020_110430image807872.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "ratio": 0.0048,
+   "votes": {
+    "A": "minor",
+    "B": "no_damage",
+    "C": "wrong_part"
+   },
+   "agreed": null
+  },
+  {
+   "key": "108",
+   "photo": "images/val/train_09012020_081549image300032.jpg",
+   "damage": "tear",
+   "part": "Headlight",
+   "ratio": 0.2733,
+   "votes": {
+    "A": "moderate",
+    "B": "moderate",
+    "C": "wrong_part"
+   },
+   "agreed": "moderate"
+  },
+  {
+   "key": "083",
+   "photo": "images/val/train_05062020_094323image26771.jpg",
+   "damage": "missing_part",
+   "part": "Back-bumper",
+   "ratio": 0.0356,
+   "votes": {
+    "A": "severe",
+    "B": "unclear",
+    "C": "unclear"
+   },
+   "agreed": "unclear"
+  },
+  {
+   "key": "020",
+   "photo": "images/val/train_05062020_094222image402750.jpg",
+   "damage": "puncture",
+   "part": "Front-bumper",
+   "ratio": 0.0195,
+   "votes": {
+    "A": "severe",
+    "B": "wrong_part",
+    "C": "wrong_part"
+   },
+   "agreed": "wrong_part"
+  },
+  {
+   "key": "094",
+   "photo": "images/val/train_03012020_115018image607892.jpg",
+   "damage": "dent",
+   "part": "Back-door",
+   "ratio": 0.043,
+   "votes": {
+    "A": "minor",
+    "B": "unclear",
+    "C": "no_damage"
+   },
+   "agreed": null
+  },
+  {
+   "key": "089",
+   "photo": "images/val/train_18112020_142145image737181.jpg",
+   "damage": "shattered_glass",
+   "part": "Windshield",
+   "ratio": 0.8364,
+   "votes": {
+    "A": "severe",
+    "B": "unclear",
+    "C": "severe"
+   },
+   "agreed": "severe"
+  },
+  {
+   "key": "126",
+   "photo": "images/val/train_13012020_095231image758177.jpg",
+   "damage": "broken_lamp",
+   "part": "Tail-light",
+   "ratio": 0.5907,
+   "votes": {
+    "A": "severe",
+    "B": "severe",
+    "C": "severe"
+   },
+   "agreed": "severe"
+  },
+  {
+   "key": "101",
+   "photo": "images/val/train_03012020_095356image828914.jpg",
+   "damage": "scratch",
+   "part": "Fender",
+   "ratio": 0.0556,
+   "votes": {
+    "A": "minor",
+    "B": "unclear",
+    "C": "minor"
+   },
+   "agreed": "minor"
+  },
+  {
+   "key": "088",
+   "photo": "images/val/train_03012020_084155image329881.jpg",
+   "damage": "tear",
+   "part": "Front-bumper",
+   "ratio": 0.001,
+   "votes": {
+    "A": "minor",
+    "B": "minor",
+    "C": "minor"
+   },
+   "agreed": "minor"
+  },
+  {
+   "key": "135",
+   "photo": "images/val/train_05022020_145500image738773.jpg",
+   "damage": "missing_part",
+   "part": "Fender",
+   "ratio": 0.9818,
+   "votes": {
+    "A": "severe",
+    "B": "unclear",
+    "C": "severe"
+   },
+   "agreed": "severe"
+  },
+  {
+   "key": "113",
+   "photo": "images/val/train_27042020_091012image510745.jpg",
+   "damage": "puncture",
+   "part": "Front-bumper",
+   "ratio": 0.0028,
+   "votes": {
+    "A": "minor",
+    "B": "unclear",
+    "C": "unclear"
+   },
+   "agreed": "unclear"
+  },
+  {
+   "key": "102",
+   "photo": "images/val/train_07012020_150747image944876.jpg",
+   "damage": "dent",
+   "part": "Front-bumper",
+   "ratio": 0.0955,
+   "votes": {
+    "A": "moderate",
+    "B": "unclear",
+    "C": "wrong_part"
+   },
+   "agreed": null
+  },
+  {
+   "key": "177",
+   "photo": "images/val/train_26102020_100656image253898.jpg",
+   "damage": "shattered_glass",
+   "part": "Windshield",
+   "ratio": 0.9121,
+   "votes": {
+    "A": "severe",
+    "B": "severe",
+    "C": "severe"
+   },
+   "agreed": "severe"
+  },
+  {
+   "key": "153",
+   "photo": "images/val/train_03012020_112734image543839.jpg",
+   "damage": "broken_lamp",
+   "part": "Tail-light",
+   "ratio": 0.9191,
+   "votes": {
+    "A": "severe",
+    "B": "severe",
+    "C": "severe"
+   },
+   "agreed": "severe"
+  },
+  {
+   "key": "069",
+   "photo": "images/val/train_17012020_091500image492571.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "ratio": 0.0358,
+   "votes": {
+    "A": "minor",
+    "B": "minor",
+    "C": "unclear"
+   },
+   "agreed": "minor"
+  },
+  {
+   "key": "091",
+   "photo": "images/val/train_30012020_091003image70976.jpg",
+   "damage": "tear",
+   "part": "Front-bumper",
+   "ratio": 0.0186,
+   "votes": {
+    "A": "severe",
+    "B": "moderate",
+    "C": "unclear"
+   },
+   "agreed": null
+  },
+  {
+   "key": "014",
+   "photo": "images/val/train_07022020_162420image186673.jpg",
+   "damage": "missing_part",
+   "part": "Front-bumper",
+   "ratio": 0.9971,
+   "votes": {
+    "A": "unclear",
+    "B": "severe",
+    "C": "severe"
+   },
+   "agreed": "severe"
+  },
+  {
+   "key": "038",
+   "photo": "images/val/train_06012020_151117image26935.jpg",
+   "damage": "puncture",
+   "part": "Front-bumper",
+   "ratio": 0.0061,
+   "votes": {
+    "A": "moderate",
+    "B": "moderate",
+    "C": "moderate"
+   },
+   "agreed": "moderate"
+  },
+  {
+   "key": "159",
+   "photo": "images/val/train_17012020_102120image827756.jpg",
+   "damage": "dent",
+   "part": "Fender",
+   "ratio": 0.0345,
+   "votes": {
+    "A": "moderate",
+    "B": "moderate",
+    "C": "moderate"
+   },
+   "agreed": "moderate"
+  },
+  {
+   "key": "103",
+   "photo": "images/val/val_13012020_084239image326852.jpg",
+   "damage": "shattered_glass",
+   "part": "Front-door",
+   "ratio": 0.279,
+   "votes": {
+    "A": "severe",
+    "B": "wrong_part",
+    "C": "wrong_part"
+   },
+   "agreed": "wrong_part"
+  },
+  {
+   "key": "068",
+   "photo": "images/val/train_30012020_151942image102931.jpg",
+   "damage": "broken_lamp",
+   "part": "Front-wheel",
+   "ratio": 0.0304,
+   "votes": {
+    "A": "severe",
+    "B": "severe",
+    "C": "wrong_part"
+   },
+   "agreed": "severe"
+  },
+  {
+   "key": "151",
+   "photo": "images/val/train_03012020_114909image987008.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "ratio": 0.0146,
+   "votes": {
+    "A": "minor",
+    "B": "unclear",
+    "C": "minor"
+   },
+   "agreed": "minor"
+  },
+  {
+   "key": "114",
+   "photo": "images/val/val_03012020_103723image488584.jpg",
+   "damage": "tear",
+   "part": "Front-door",
+   "ratio": 0.0065,
+   "votes": {
+    "A": "moderate",
+    "B": "wrong_part",
+    "C": "wrong_part"
+   },
+   "agreed": "wrong_part"
+  },
+  {
+   "key": "004",
+   "photo": "images/val/train_02012020_085412image600864.jpg",
+   "damage": "missing_part",
+   "part": "Back-door",
+   "ratio": 0.0466,
+   "votes": {
+    "A": "severe",
+    "B": "severe",
+    "C": "severe"
+   },
+   "agreed": "severe"
+  },
+  {
+   "key": "182",
+   "photo": "images/val/train_26112020_100306image971552.jpg",
+   "damage": "puncture",
+   "part": "Front-bumper",
+   "ratio": 0.0366,
+   "votes": {
+    "A": "moderate",
+    "B": "moderate",
+    "C": "unclear"
+   },
+   "agreed": "moderate"
+  },
+  {
+   "key": "137",
+   "photo": "images/val/train_31012020_143852image866091.jpg",
+   "damage": "dent",
+   "part": "Back-door",
+   "ratio": 0.3689,
+   "votes": {
+    "A": "moderate",
+    "B": "moderate",
+    "C": "moderate"
+   },
+   "agreed": "moderate"
+  },
+  {
+   "key": "011",
+   "photo": "images/val/train_18012021_095501image9118.jpg",
+   "damage": "shattered_glass",
+   "part": "Front-wheel",
+   "ratio": 0.5349,
+   "votes": {
+    "A": "severe",
+    "B": "wrong_part",
+    "C": "wrong_part"
+   },
+   "agreed": "wrong_part"
+  },
+  {
+   "key": "087",
+   "photo": "images/val/train_06012020_100736image172633.jpg",
+   "damage": "broken_lamp",
+   "part": "Front-bumper",
+   "ratio": 0.0683,
+   "votes": {
+    "A": "moderate",
+    "B": "unclear",
+    "C": "severe"
+   },
+   "agreed": null
+  },
+  {
+   "key": "143",
+   "photo": "images/val/val_07012020_111538image320966.jpg",
+   "damage": "scratch",
+   "part": "Back-door",
+   "ratio": 0.1511,
+   "votes": {
+    "A": "minor",
+    "B": "minor",
+    "C": "minor"
+   },
+   "agreed": "minor"
+  },
+  {
+   "key": "008",
+   "photo": "images/val/val_14012020_103447image751318.jpg",
+   "damage": "tear",
+   "part": "Front-bumper",
+   "ratio": 0.0456,
+   "votes": {
+    "A": "minor",
+    "B": "moderate",
+    "C": "moderate"
+   },
+   "agreed": "moderate"
+  },
+  {
+   "key": "169",
+   "photo": "images/val/train_03012020_102730image580584.jpg",
+   "damage": "missing_part",
+   "part": "Back-door",
+   "ratio": 0.1686,
+   "votes": {
+    "A": "severe",
+    "B": "severe",
+    "C": "severe"
+   },
+   "agreed": "severe"
+  },
+  {
+   "key": "005",
+   "photo": "images/val/train_30012020_142039image623219.jpg",
+   "damage": "puncture",
+   "part": "Front-bumper",
+   "ratio": 0.0537,
+   "votes": {
+    "A": "unclear",
+    "B": "severe",
+    "C": "moderate"
+   },
+   "agreed": null
+  },
+  {
+   "key": "009",
+   "photo": "images/val/train_03012020_103801image241633.jpg",
+   "damage": "dent",
+   "part": "Front-bumper",
+   "ratio": 0.7191,
+   "votes": {
+    "A": "moderate",
+    "B": "moderate",
+    "C": "unclear"
+   },
+   "agreed": "moderate"
+  },
+  {
+   "key": "119",
+   "photo": "images/val/train_06022020_085453image240779.jpg",
+   "damage": "shattered_glass",
+   "part": "Front-wheel",
+   "ratio": 0.6659,
+   "votes": {
+    "A": "wrong_part",
+    "B": "wrong_part",
+    "C": "wrong_part"
+   },
+   "agreed": "wrong_part"
+  },
+  {
+   "key": "161",
+   "photo": "images/val/train_11012020_150049image817321.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "ratio": 0.0567,
+   "votes": {
+    "A": "moderate",
+    "B": "minor",
+    "C": "minor"
+   },
+   "agreed": "minor"
+  },
+  {
+   "key": "032",
+   "photo": "images/val/train_28122020_135731image584953.jpg",
+   "damage": "tear",
+   "part": "Front-bumper",
+   "ratio": 0.0154,
+   "votes": {
+    "A": "unclear",
+    "B": "severe",
+    "C": "moderate"
+   },
+   "agreed": null
+  },
+  {
+   "key": "085",
+   "photo": "images/val/train_14012020_082735image868477.jpg",
+   "damage": "missing_part",
+   "part": "Back-wheel",
+   "ratio": 0.1716,
+   "votes": {
+    "A": "unclear",
+    "B": "severe",
+    "C": "severe"
+   },
+   "agreed": "severe"
+  },
+  {
+   "key": "015",
+   "photo": "images/val/train_10032020_105009image609945.jpg",
+   "damage": "puncture",
+   "part": "Back-bumper",
+   "ratio": 0.0188,
+   "votes": {
+    "A": "severe",
+    "B": "moderate",
+    "C": "moderate"
+   },
+   "agreed": "moderate"
+  },
+  {
+   "key": "039",
+   "photo": "images/val/val_07012020_104748image846752.jpg",
+   "damage": "dent",
+   "part": "Fender",
+   "ratio": 0.0228,
+   "votes": {
+    "A": "minor",
+    "B": "unclear",
+    "C": "wrong_part"
+   },
+   "agreed": null
+  }
+ ]
+}

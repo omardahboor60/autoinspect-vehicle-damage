@@ -1,0 +1,478 @@
+{
+ "purpose": "review of linked parts by a team member",
+ "date": "2026-12-26",
+ "independent": false,
+ "photos": "100 random VehiDE validation photos, random.Random(8)",
+ "damages": 131,
+ "linked": 57,
+ "wrong_part": [
+  7,
+  11,
+  22,
+  24,
+  32,
+  34,
+  37,
+  50,
+  51,
+  55
+ ],
+ "examples": [
+  {
+   "number": 1,
+   "photo": "images/val/train_10012020_081749image137494.jpg",
+   "damage": "scratch",
+   "part": "Fender",
+   "coverage": 1.0,
+   "wrong": false
+  },
+  {
+   "number": 2,
+   "photo": "images/val/train_10012020_081749image137494.jpg",
+   "damage": "scratch",
+   "part": "Fender",
+   "coverage": 1.0,
+   "wrong": false
+  },
+  {
+   "number": 3,
+   "photo": "images/val/train_08012020_104234image949145.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "coverage": 1.0,
+   "wrong": false
+  },
+  {
+   "number": 4,
+   "photo": "images/val/train_03012020_111146image25241.jpg",
+   "damage": "tear",
+   "part": "Front-bumper",
+   "coverage": 0.501,
+   "wrong": false
+  },
+  {
+   "number": 5,
+   "photo": "images/val/train_07012020_082452image162117.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "coverage": 1.0,
+   "wrong": false
+  },
+  {
+   "number": 6,
+   "photo": "images/val/train_07012020_082452image162117.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "coverage": 0.998,
+   "wrong": false
+  },
+  {
+   "number": 7,
+   "photo": "images/val/train_11112020_162907image763368.jpg",
+   "damage": "missing_part",
+   "part": "Front-door",
+   "coverage": 0.644,
+   "wrong": true
+  },
+  {
+   "number": 8,
+   "photo": "images/val/train_09012020_081549image799873.jpg",
+   "damage": "tear",
+   "part": "Headlight",
+   "coverage": 0.525,
+   "wrong": false
+  },
+  {
+   "number": 9,
+   "photo": "images/val/train_20012020_092538image225151.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "coverage": 0.952,
+   "wrong": false
+  },
+  {
+   "number": 10,
+   "photo": "images/val/train_20012020_082544image158119.jpg",
+   "damage": "scratch",
+   "part": "Back-door",
+   "coverage": 0.619,
+   "wrong": false
+  },
+  {
+   "number": 11,
+   "photo": "images/val/val_06102020_083128image264211.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "coverage": 0.982,
+   "wrong": true
+  },
+  {
+   "number": 12,
+   "photo": "images/val/train_08012020_104133image77502.jpg",
+   "damage": "scratch",
+   "part": "Rocker-panel",
+   "coverage": 0.848,
+   "wrong": false
+  },
+  {
+   "number": 13,
+   "photo": "images/val/train_20012020_092609image490711.jpg",
+   "damage": "dent",
+   "part": "License-plate",
+   "coverage": 0.737,
+   "wrong": false
+  },
+  {
+   "number": 14,
+   "photo": "images/val/train_20012020_092609image490711.jpg",
+   "damage": "tear",
+   "part": "Front-bumper",
+   "coverage": 1.0,
+   "wrong": false
+  },
+  {
+   "number": 15,
+   "photo": "images/val/train_05102020_083026image676758.jpg",
+   "damage": "dent",
+   "part": "Back-bumper",
+   "coverage": 0.99,
+   "wrong": false
+  },
+  {
+   "number": 16,
+   "photo": "images/val/train_05102020_083026image676758.jpg",
+   "damage": "scratch",
+   "part": "Back-bumper",
+   "coverage": 0.989,
+   "wrong": false
+  },
+  {
+   "number": 17,
+   "photo": "images/val/train_10012020_103822image624971.jpg",
+   "damage": "missing_part",
+   "part": "Mirror",
+   "coverage": 0.975,
+   "wrong": false
+  },
+  {
+   "number": 18,
+   "photo": "images/val/train_10012020_103822image624971.jpg",
+   "damage": "scratch",
+   "part": "Front-door",
+   "coverage": 1.0,
+   "wrong": false
+  },
+  {
+   "number": 19,
+   "photo": "images/val/train_02012020_155811image972647.jpg",
+   "damage": "dent",
+   "part": "Fender",
+   "coverage": 0.986,
+   "wrong": false
+  },
+  {
+   "number": 20,
+   "photo": "images/val/train_31012020_084720image720631.jpg",
+   "damage": "broken_lamp",
+   "part": "Headlight",
+   "coverage": 0.97,
+   "wrong": false
+  },
+  {
+   "number": 21,
+   "photo": "images/val/train_31012020_084720image720631.jpg",
+   "damage": "tear",
+   "part": "Headlight",
+   "coverage": 0.853,
+   "wrong": false
+  },
+  {
+   "number": 22,
+   "photo": "images/val/train_18012021_095501image9118.jpg",
+   "damage": "shattered_glass",
+   "part": "Front-wheel",
+   "coverage": 1.0,
+   "wrong": true
+  },
+  {
+   "number": 23,
+   "photo": "images/val/train_12102020_140112image698170.jpg",
+   "damage": "dent",
+   "part": "Hood",
+   "coverage": 0.991,
+   "wrong": false
+  },
+  {
+   "number": 24,
+   "photo": "images/val/train_06012020_091656image440470.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "coverage": 1.0,
+   "wrong": true
+  },
+  {
+   "number": 25,
+   "photo": "images/val/val_14092020_092354image133124.jpg",
+   "damage": "scratch",
+   "part": "Back-bumper",
+   "coverage": 1.0,
+   "wrong": false
+  },
+  {
+   "number": 26,
+   "photo": "images/val/train_10012020_103832image661181.jpg",
+   "damage": "missing_part",
+   "part": "Mirror",
+   "coverage": 0.969,
+   "wrong": false
+  },
+  {
+   "number": 27,
+   "photo": "images/val/train_30012020_095322image833791.jpg",
+   "damage": "scratch",
+   "part": "Fender",
+   "coverage": 1.0,
+   "wrong": false
+  },
+  {
+   "number": 28,
+   "photo": "images/val/train_31012020_083050image137647.jpg",
+   "damage": "broken_lamp",
+   "part": "Tail-light",
+   "coverage": 0.978,
+   "wrong": false
+  },
+  {
+   "number": 29,
+   "photo": "images/val/train_08122020_112944image995964.jpg",
+   "damage": "shattered_glass",
+   "part": "Windshield",
+   "coverage": 0.994,
+   "wrong": false
+  },
+  {
+   "number": 30,
+   "photo": "images/val/train_07012020_084151image61385.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "coverage": 1.0,
+   "wrong": false
+  },
+  {
+   "number": 31,
+   "photo": "images/val/train_07012020_084151image61385.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "coverage": 0.808,
+   "wrong": false
+  },
+  {
+   "number": 32,
+   "photo": "images/val/val_13012020_084239image326852.jpg",
+   "damage": "shattered_glass",
+   "part": "Front-door",
+   "coverage": 0.698,
+   "wrong": true
+  },
+  {
+   "number": 33,
+   "photo": "images/val/train_03012020_103008image924117.jpg",
+   "damage": "scratch",
+   "part": "Quarter-panel",
+   "coverage": 1.0,
+   "wrong": false
+  },
+  {
+   "number": 34,
+   "photo": "images/val/train_08012020_104257image432713.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "coverage": 0.979,
+   "wrong": true
+  },
+  {
+   "number": 35,
+   "photo": "images/val/train_08012020_104257image432713.jpg",
+   "damage": "scratch",
+   "part": "Back-door",
+   "coverage": 1.0,
+   "wrong": false
+  },
+  {
+   "number": 36,
+   "photo": "images/val/train_07012020_110338image100601.jpg",
+   "damage": "dent",
+   "part": "Fender",
+   "coverage": 0.952,
+   "wrong": false
+  },
+  {
+   "number": 37,
+   "photo": "images/val/val_07012020_104748image846752.jpg",
+   "damage": "dent",
+   "part": "Fender",
+   "coverage": 1.0,
+   "wrong": true
+  },
+  {
+   "number": 38,
+   "photo": "images/val/train_16012020_102734image730713.jpg",
+   "damage": "broken_lamp",
+   "part": "Headlight",
+   "coverage": 0.988,
+   "wrong": false
+  },
+  {
+   "number": 39,
+   "photo": "images/val/train_16012020_102734image730713.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "coverage": 1.0,
+   "wrong": false
+  },
+  {
+   "number": 40,
+   "photo": "images/val/train_16012020_102734image730713.jpg",
+   "damage": "tear",
+   "part": "Front-bumper",
+   "coverage": 0.949,
+   "wrong": false
+  },
+  {
+   "number": 41,
+   "photo": "images/val/train_16012020_102734image730713.jpg",
+   "damage": "tear",
+   "part": "Fender",
+   "coverage": 0.623,
+   "wrong": false
+  },
+  {
+   "number": 42,
+   "photo": "images/val/train_07012020_111902image267030.jpg",
+   "damage": "scratch",
+   "part": "Fender",
+   "coverage": 1.0,
+   "wrong": false
+  },
+  {
+   "number": 43,
+   "photo": "images/val/train_14012020_092028image297611.jpg",
+   "damage": "scratch",
+   "part": "Fender",
+   "coverage": 0.978,
+   "wrong": false
+  },
+  {
+   "number": 44,
+   "photo": "images/val/train_16012020_102742image558871.jpg",
+   "damage": "scratch",
+   "part": "Fender",
+   "coverage": 1.0,
+   "wrong": false
+  },
+  {
+   "number": 45,
+   "photo": "images/val/train_16012020_102742image558871.jpg",
+   "damage": "broken_lamp",
+   "part": "Headlight",
+   "coverage": 0.997,
+   "wrong": false
+  },
+  {
+   "number": 46,
+   "photo": "images/val/train_30012020_142832image910253.jpg",
+   "damage": "tear",
+   "part": "Front-bumper",
+   "coverage": 0.941,
+   "wrong": false
+  },
+  {
+   "number": 47,
+   "photo": "images/val/train_30012020_142832image910253.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "coverage": 1.0,
+   "wrong": false
+  },
+  {
+   "number": 48,
+   "photo": "images/val/train_08012020_104424image661581.jpg",
+   "damage": "scratch",
+   "part": "Front-door",
+   "coverage": 0.998,
+   "wrong": false
+  },
+  {
+   "number": 49,
+   "photo": "images/val/train_16012020_102702image998720.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "coverage": 1.0,
+   "wrong": false
+  },
+  {
+   "number": 50,
+   "photo": "images/val/train_30102020_085534image486690.jpg",
+   "damage": "shattered_glass",
+   "part": "Front-bumper",
+   "coverage": 0.988,
+   "wrong": true
+  },
+  {
+   "number": 51,
+   "photo": "images/val/train_31012020_143849image505542.jpg",
+   "damage": "dent",
+   "part": "Fender",
+   "coverage": 0.979,
+   "wrong": true
+  },
+  {
+   "number": 52,
+   "photo": "images/val/train_15012020_155336image13559.jpg",
+   "damage": "broken_lamp",
+   "part": "Tail-light",
+   "coverage": 0.763,
+   "wrong": false
+  },
+  {
+   "number": 53,
+   "photo": "images/val/train_11012020_150102image359624.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "coverage": 0.995,
+   "wrong": false
+  },
+  {
+   "number": 54,
+   "photo": "images/val/train_02012020_104306image335186.jpg",
+   "damage": "dent",
+   "part": "Quarter-panel",
+   "coverage": 1.0,
+   "wrong": false
+  },
+  {
+   "number": 55,
+   "photo": "images/val/train_13012020_154225image661715.jpg",
+   "damage": "scratch",
+   "part": "Front-bumper",
+   "coverage": 0.999,
+   "wrong": true
+  },
+  {
+   "number": 56,
+   "photo": "images/val/train_15012020_155303image982420.jpg",
+   "damage": "broken_lamp",
+   "part": "Tail-light",
+   "coverage": 0.992,
+   "wrong": false
+  },
+  {
+   "number": 57,
+   "photo": "images/val/train_13102020_074436image842802.jpg",
+   "damage": "missing_part",
+   "part": "Front-bumper",
+   "coverage": 0.923,
+   "wrong": false
+  }
+ ]
+}

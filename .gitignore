@@ -1,0 +1,69 @@
+# ---------------------------------------------------------------- secrets / env
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# ---------------------------------------------------------------- Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-*/
+venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# ---------------------------------------------------------------- backend runtime data
+# SQLite database (+ WAL/SHM), backups and uploaded images are local, private data.
+backend/data/*
+!backend/data/README.md
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# ---------------------------------------------------------------- research data & models
+ml/data/*
+!ml/data/README.md
+ml/models/
+ml/runs/
+ml/outputs/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.h5
+*.pkl
+*.joblib
+*.weights
+
+# ---------------------------------------------------------------- Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+
+# ---------------------------------------------------------------- OS / editor / temp
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea/
+# Contains absolute paths that are only valid on one computer.
+.claude/launch.json
+.claude/settings.local.json

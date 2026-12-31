@@ -1,0 +1,55 @@
+{
+ "dataset": "car_parts",
+ "images": 998,
+ "objects": {
+  "train": 12702,
+  "test": 1527,
+  "val": 1537
+ },
+ "problems": [],
+ "problem_count": 0,
+ "masks_compared": 3722,
+ "mean_mask_iou": 1.0,
+ "lowest_mask_iou": [
+  [
+   "Car_damages_277#0",
+   1.0
+  ],
+  [
+   "Car_damages_277#1",
+   1.0
+  ],
+  [
+   "Car_damages_277#2",
+   1.0
+  ],
+  [
+   "Car_damages_277#3",
+   1.0
+  ],
+  [
+   "Car_damages_277#4",
+   1.0
+  ],
+  [
+   "Car_damages_277#5",
+   1.0
+  ],
+  [
+   "Car_damages_277#6",
+   1.0
+  ],
+  [
+   "Car_damages_277#7",
+   1.0
+  ],
+  [
+   "Car_damages_277#8",
+   1.0
+  ],
+  [
+   "Car_damages_277#9",
+   1.0
+  ]
+ ]
+}

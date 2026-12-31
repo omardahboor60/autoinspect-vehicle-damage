@@ -1,0 +1,112 @@
+{
+ "dataset": "vehide",
+ "seed": 20261223,
+ "images_in_dataset": 13622,
+ "images_used": 13358,
+ "images": {
+  "train": 10636,
+  "val": 1361,
+  "test": 1361
+ },
+ "excluded": {
+  "picture data missing (grey area)": 11,
+  "no usable annotation": 1,
+  "vehicle unknown, taken within 10 min of a val/test photo": 252
+ },
+ "polygons_dropped_as_tiny": 128,
+ "groups": 4653,
+ "largest_group": 138,
+ "unknown_vehicle_photos_in_train": 1356,
+ "classes": {
+  "broken_lamp": {
+   "images": {
+    "train": 1823,
+    "val": 235,
+    "test": 235
+   },
+   "objects": {
+    "train": 2119,
+    "val": 267,
+    "test": 277
+   }
+  },
+  "dent": {
+   "images": {
+    "train": 3383,
+    "val": 432,
+    "test": 433
+   },
+   "objects": {
+    "train": 4364,
+    "val": 544,
+    "test": 556
+   }
+  },
+  "missing_part": {
+   "images": {
+    "train": 1839,
+    "val": 236,
+    "test": 236
+   },
+   "objects": {
+    "train": 2093,
+    "val": 266,
+    "test": 273
+   }
+  },
+  "puncture": {
+   "images": {
+    "train": 1467,
+    "val": 186,
+    "test": 185
+   },
+   "objects": {
+    "train": 1912,
+    "val": 222,
+    "test": 231
+   }
+  },
+  "scratch": {
+   "images": {
+    "train": 5375,
+    "val": 686,
+    "test": 686
+   },
+   "objects": {
+    "train": 11336,
+    "val": 1492,
+    "test": 1447
+   }
+  },
+  "shattered_glass": {
+   "images": {
+    "train": 1634,
+    "val": 207,
+    "test": 207
+   },
+   "objects": {
+    "train": 1701,
+    "val": 220,
+    "test": 213
+   }
+  },
+  "tear": {
+   "images": {
+    "train": 2946,
+    "val": 376,
+    "test": 377
+   },
+   "objects": {
+    "train": 4262,
+    "val": 512,
+    "test": 533
+   }
+  }
+ },
+ "leakage": {
+  "groups_in_several_splits": 0,
+  "identical_files_in_several_splits": 0,
+  "near_duplicates_in_several_splits": 0,
+  "audit_vehicles_in_several_splits": 0
+ }
+}

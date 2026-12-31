@@ -1,0 +1,275 @@
+{
+ "dataset": "car_parts",
+ "seed": 20261223,
+ "images_in_dataset": 998,
+ "images_used": 998,
+ "images": {
+  "train": 798,
+  "val": 100,
+  "test": 100
+ },
+ "excluded": {},
+ "polygons_dropped_as_tiny": 1,
+ "groups": 997,
+ "largest_group": 2,
+ "unknown_vehicle_photos_in_train": 0,
+ "classes": {
+  "Back-bumper": {
+   "images": {
+    "train": 356,
+    "test": 43,
+    "val": 42
+   },
+   "objects": {
+    "train": 357,
+    "test": 44,
+    "val": 42
+   }
+  },
+  "Back-door": {
+   "images": {
+    "train": 574,
+    "test": 70,
+    "val": 70
+   },
+   "objects": {
+    "train": 578,
+    "test": 71,
+    "val": 72
+   }
+  },
+  "Back-wheel": {
+   "images": {
+    "train": 688,
+    "val": 84,
+    "test": 84
+   },
+   "objects": {
+    "train": 693,
+    "val": 86,
+    "test": 86
+   }
+  },
+  "Back-window": {
+   "images": {
+    "train": 654,
+    "val": 79,
+    "test": 79
+   },
+   "objects": {
+    "train": 1000,
+    "val": 123,
+    "test": 113
+   }
+  },
+  "Back-windshield": {
+   "images": {
+    "train": 216,
+    "test": 27,
+    "val": 27
+   },
+   "objects": {
+    "train": 216,
+    "test": 27,
+    "val": 28
+   }
+  },
+  "Fender": {
+   "images": {
+    "train": 720,
+    "val": 87,
+    "test": 88
+   },
+   "objects": {
+    "train": 754,
+    "val": 90,
+    "test": 91
+   }
+  },
+  "Front-bumper": {
+   "images": {
+    "val": 65,
+    "test": 69,
+    "train": 559
+   },
+   "objects": {
+    "val": 65,
+    "test": 74,
+    "train": 566
+   }
+  },
+  "Front-door": {
+   "images": {
+    "train": 729,
+    "val": 88,
+    "test": 88
+   },
+   "objects": {
+    "train": 739,
+    "val": 90,
+    "test": 88
+   }
+  },
+  "Front-wheel": {
+   "images": {
+    "train": 707,
+    "val": 87,
+    "test": 85
+   },
+   "objects": {
+    "train": 712,
+    "val": 87,
+    "test": 86
+   }
+  },
+  "Front-window": {
+   "images": {
+    "train": 668,
+    "val": 78,
+    "test": 80
+   },
+   "objects": {
+    "train": 777,
+    "val": 87,
+    "test": 87
+   }
+  },
+  "Grille": {
+   "images": {
+    "val": 51,
+    "train": 427,
+    "test": 53
+   },
+   "objects": {
+    "val": 55,
+    "train": 464,
+    "test": 58
+   }
+  },
+  "Headlight": {
+   "images": {
+    "val": 64,
+    "test": 65,
+    "train": 529
+   },
+   "objects": {
+    "val": 92,
+    "test": 86,
+    "train": 736
+   }
+  },
+  "Hood": {
+   "images": {
+    "train": 573,
+    "val": 69,
+    "test": 70
+   },
+   "objects": {
+    "train": 573,
+    "val": 69,
+    "test": 70
+   }
+  },
+  "License-plate": {
+   "images": {
+    "train": 296,
+    "val": 35,
+    "test": 37
+   },
+   "objects": {
+    "train": 298,
+    "val": 35,
+    "test": 37
+   }
+  },
+  "Mirror": {
+   "images": {
+    "train": 674,
+    "val": 82,
+    "test": 83
+   },
+   "objects": {
+    "train": 796,
+    "val": 95,
+    "test": 96
+   }
+  },
+  "Quarter-panel": {
+   "images": {
+    "train": 676,
+    "val": 81,
+    "test": 81
+   },
+   "objects": {
+    "train": 689,
+    "val": 85,
+    "test": 81
+   }
+  },
+  "Rocker-panel": {
+   "images": {
+    "train": 692,
+    "val": 82,
+    "test": 84
+   },
+   "objects": {
+    "train": 694,
+    "val": 82,
+    "test": 84
+   }
+  },
+  "Roof": {
+   "images": {
+    "train": 639,
+    "val": 75,
+    "test": 76
+   },
+   "objects": {
+    "train": 639,
+    "val": 77,
+    "test": 77
+   }
+  },
+  "Tail-light": {
+   "images": {
+    "train": 380,
+    "val": 45,
+    "test": 45
+   },
+   "objects": {
+    "train": 582,
+    "val": 75,
+    "test": 64
+   }
+  },
+  "Trunk": {
+   "images": {
+    "train": 281,
+    "test": 35,
+    "val": 35
+   },
+   "objects": {
+    "train": 331,
+    "test": 43,
+    "val": 42
+   }
+  },
+  "Windshield": {
+   "images": {
+    "val": 60,
+    "test": 64,
+    "train": 507
+   },
+   "objects": {
+    "val": 60,
+    "test": 64,
+    "train": 508
+   }
+  }
+ },
+ "leakage": {
+  "groups_in_several_splits": 0,
+  "identical_files_in_several_splits": 0,
+  "near_duplicates_in_several_splits": 0
+ }
+}
